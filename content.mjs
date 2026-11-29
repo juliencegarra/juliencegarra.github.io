@@ -87,7 +87,7 @@ export const T = {
           ],
           [
             "ELIZA",
-            "Python port of Weizenbaum's program, <a href=\"https://juliencegarra.github.io/eliza-python/web/\">try it online</a>."
+            "Python port of Weizenbaum's program ELIZA (DOCTOR), <a href=\"https://juliencegarra.github.io/eliza-python/web/\">try it online</a>."
           ]
         ]
       ],
@@ -178,7 +178,7 @@ export const T = {
           ],
           [
             "ELIZA",
-            "Portage en Python du programme de Weizenbaum, <a href=\"https://juliencegarra.github.io/eliza-python/web/\">à essayer en ligne</a>."
+            "Portage en Python du programme ELIZA (DOCTOR) de Weizenbaum, <a href=\"https://juliencegarra.github.io/eliza-python/web/\">à essayer en ligne</a>."
           ]
         ]
       ],
