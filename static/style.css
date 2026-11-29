@@ -21,8 +21,8 @@ header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content:
 .name { font-size: 1.7rem; color: var(--fg); }
 .name:hover { text-decoration: none; }
 nav { display: flex; gap: 1.1rem; }
-nav a { color: var(--fg); padding-bottom: .05rem; }
-nav a[aria-current] { border-bottom: 1px solid currentColor; }
+nav a { color: var(--fg); padding-bottom: .05rem; border-bottom: 1px solid transparent; }
+nav a:hover, nav a[aria-current] { text-decoration: none; border-bottom-color: currentColor; }
 
 .home { display: grid; grid-template-columns: 150px minmax(0, 38rem); gap: 2.6rem; justify-content: center; }
 .portrait img, .mono { display: block; width: 150px; height: 150px; object-fit: cover; border-radius: 50%; }
